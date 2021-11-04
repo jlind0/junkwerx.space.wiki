@@ -9,4 +9,8 @@ If you would like to join the team please email [group@junkwerx.space](mailto:gr
 ## LinkedIn
 Please click the following link to join our public LinkedIn message group: [http://chat.junkwerx.space](http://chat.junkwerx.space)
 
+## Miro
+Miro is a group whiteboard/diagraming platform. The project can be found at [http://miro.junkwerx.space](http://miro.junkwerx.space).
+### Boards
+#### [Strategy](http://strategy.miro.junkwerx.space)
 
