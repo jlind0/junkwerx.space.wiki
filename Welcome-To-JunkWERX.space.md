@@ -16,3 +16,6 @@ Miro is a group whiteboard/diagraming platform. The project can be found at [htt
 ### Boards
 #### [Strategy](http://strategy.miro.junkwerx.space)
 
+## Microsoft Teams
+### Standing Meeting
+This is a standing Microsoft Teams Meeting, come and go as you please. Anyone can join. If there is spam/inappropriate behavior please contact [jason.lind@junkwerx.space](mailto:jason.lind@junkwerx.space). [http://meeting.teams.junkwerx.space])(http://meeting.teams.junkwerx.space).
