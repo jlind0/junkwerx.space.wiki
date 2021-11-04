@@ -5,6 +5,8 @@ We are seeking partners who are both SMEs and those who have underlying platform
 
 If you would like to join the team please email [group@junkwerx.space](mailto:group@junkwerx.space), preferably with your GitHub ID to gain contribution rights to this Wiki.
 
+Proposal deadline is 18 November 2021.
+
 # Communication Platforms
 ## LinkedIn
 Please click the following link to join our public LinkedIn message group: [http://chat.junkwerx.space](http://chat.junkwerx.space)
