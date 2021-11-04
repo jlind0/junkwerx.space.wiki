@@ -1,0 +1,12 @@
+# Welcome to [JunkWERX.space](http://junkwerx.space)
+At JunkWERX.space we are forming to tackle the [DIU Space Visualization Challenge](http://diu.challenge.jukewerx.space). We are intending to put together a Data Analytics solution that presents, predicts, analyzes and trains resources with regards to the management of "Space Junk". Key technologies include AR/VR, Artificial Intelligence, Big Data and Knowledge/Learning platforms.
+
+We are seeking partners who are both SMEs and those who have underlying platforms around the TRL 7 level to design a proposal to achieve a TRL 5 integration within a year of project approval. The greatest challenge identified thus far is the availability and quality of satellite data.
+
+If you would like to join the team please email [group@junkwerx.space](mailto:group@junkwerx.space), preferably with your GitHub ID to gain contribution rights to this Wiki.
+
+# Communication Platforms
+## LinkedIn
+Please click the following link to join our public LinkedIn message group: [http://chat.junkwerx.space](http://chat.junkwerx.space)
+
+
