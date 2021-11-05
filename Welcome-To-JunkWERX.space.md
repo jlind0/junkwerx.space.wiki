@@ -7,6 +7,9 @@ If you would like to join the team please email [group@junkwerx.space](mailto:gr
 
 Proposal deadline is 18 November 2021.
 
+#SpaceWERX Orbit Prime
+An article outlining what could be another applicable challenge, this time on delivery mechanism to deoribit sats, can be found [http://spacewerx.challenge.junkwerx.space](http://spacewerx.challenge.junkwerx.space)
+
 # Communication Platforms
 ## LinkedIn
 Please click the following link to join our public LinkedIn message group: [http://chat.junkwerx.space](http://chat.junkwerx.space)
