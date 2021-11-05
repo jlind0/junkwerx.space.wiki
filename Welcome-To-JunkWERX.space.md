@@ -15,7 +15,10 @@ An article outlining what could be another applicable challenge, this time on de
 
 # Communication Platforms
 ## LinkedIn
+### Chat
 Please click the following link to join our public LinkedIn message group: [http://chat.junkwerx.space](http://chat.junkwerx.space)
+### Company
+Visit our Company Page: [https://www.linkedin.com/company/junkwerx](https://www.linkedin.com/company/junkwerx)
 
 ## Miro
 Miro is a group whiteboard/diagraming platform. The project can be found at [http://miro.junkwerx.space](http://miro.junkwerx.space).
