@@ -7,6 +7,9 @@ If you would like to join the team please email [group@junkwerx.space](mailto:gr
 
 Proposal deadline is 18 November 2021.
 
+## Mission Statement
+Innovativion via knowledge-based architecture. We are increasing human understanding of Space Junk's challenges and rewards. We are fixing Space Junk through technology, process, and public policy transformation through application visualization, predicative analysis, syndicated standards-based capture, execution, performance integration among arbitrary data sources and providers, decision-makers at all levels. We are executors of implementations to achieve the cleaning of space and prevention of catastrophic failure due to satellite conjunction from an intended controlled deorbit or launch into orbit.
+
 ## JunkWERX.space's Role
 JunkWERX.space’s primary roles are Coalition Formation, Project Management and Integration Architecture. We have already engaged 21 people ranging from SMEs, to Technical/Enterprise Architects to Potential Partners. 
 
